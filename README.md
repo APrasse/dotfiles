@@ -9,7 +9,7 @@ Enthalten sind nur Dinge, die ich gegenüber den Omarchy-Standards geändert hab
 | Paket | Inhalt |
 |---|---|
 | `bash` | `.XCompose` (eigene Compose-Kürzel) |
-| `git` | Git-Config (Name, Mail, `defaultBranch = dev`) |
+| `git` | Git-Config (Name, Mail, `defaultBranch = main`) |
 | `hypr` | Hyprland-Overrides (Bindings, Input/AltGr-Layout, Look) + hyprmoncfg-Monitorprofile |
 | `omarchy` | Bar-Layout (`shell.json`), Default-Agent, Diktat-Provider |
 | `nvim` | LazyVim-Config (ohne `theme.lua`, den verwaltet Omarchy) |
