@@ -1,0 +1,68 @@
+{
+  "name": "home",
+  "created_at": "2026-09-09T18:51:20.414911472Z",
+  "updated_at": "2026-09-09T18:51:20.41540624Z",
+  "outputs": [
+    {
+      "key": "asustek computer inc|rog pg278qr|#asotmgkgql3d",
+      "match_key": "asustek computer inc|rog pg278qr|#asotmgkgql3d",
+      "name": "DP-2",
+      "description": "ASUSTek COMPUTER INC ROG PG278QR #ASOtMGKgql3d",
+      "make": "ASUSTek COMPUTER INC",
+      "model": "ROG PG278QR",
+      "serial": "#ASOtMGKgql3d",
+      "enabled": true,
+      "mode": "2560x1440@165.00Hz",
+      "width": 2560,
+      "height": 1440,
+      "refresh": 165,
+      "x": -974,
+      "y": 55,
+      "scale": 1,
+      "transform": 0,
+      "bitdepth": 8,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0
+    },
+    {
+      "key": "asustek computer inc|xg27aqwmg|tclmtf073970",
+      "match_key": "asustek computer inc|xg27aqwmg|tclmtf073970",
+      "name": "DP-1",
+      "description": "ASUSTek COMPUTER INC XG27AQWMG TCLMTF073970",
+      "make": "ASUSTek COMPUTER INC",
+      "model": "XG27AQWMG",
+      "serial": "TCLMTF073970",
+      "enabled": true,
+      "mode": "2560x1440@279.96Hz",
+      "width": 2560,
+      "height": 1440,
+      "refresh": 279.96,
+      "x": 1586,
+      "y": 55,
+      "scale": 1,
+      "transform": 0,
+      "bitdepth": 8,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0
+    }
+  ],
+  "workspaces": {
+    "enabled": false,
+    "strategy": "sequential",
+    "max_workspaces": 9,
+    "group_size": 3,
+    "monitor_order": [
+      "asustek computer inc|xg27aqwmg|tclmtf073970",
+      "asustek computer inc|rog pg278qr|#asotmgkgql3d"
+    ]
+  },
+  "exec": ""
+}
