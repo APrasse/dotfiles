@@ -12,7 +12,9 @@ Enthalten sind nur Dinge, die ich gegenüber den Omarchy-Standards geändert hab
 | `git` | Git-Config (Name, Mail, `defaultBranch = dev`) |
 | `hypr` | Hyprland-Overrides (Bindings, Input/AltGr-Layout, Look) + hyprmoncfg-Monitorprofile |
 | `omarchy` | Bar-Layout (`shell.json`), Default-Agent, Diktat-Provider |
-| `nvim` | LazyVim-Config |
+| `nvim` | LazyVim-Config (ohne `theme.lua`, den verwaltet Omarchy) |
+| `ghostty` | Terminal-Config |
+| `lazygit` | lazygit-Config (noch leer, für spätere Anpassungen) |
 | `herdr` | herdr-Config |
 | `fcitx5` | Eingabemethoden |
 | `voxtype` | Diktat (Whisper, Deutsch) |
